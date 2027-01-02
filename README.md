@@ -12,6 +12,14 @@
 
 ---
 
+<!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
+## Try it live
+
+A task list that stays in your browser. **[Open To-Do List](https://alimul-avro.github.io/to-do-list/)**. It is free and runs in your browser.
+
+<a href="https://alimul-avro.github.io/to-do-list/"><img src="https://alimul-avro.github.io/home/img/tool-to-do-list.webp" width="560" alt="To-Do List" /></a>
+<!-- tour:end -->
+
 ## Features
 
 - Create, toggle completion, and delete tasks directly in the browser.
